@@ -1,0 +1,29 @@
+# ==============================================================================
+# Fraud Anomaly Detection Workbench - Python Dependencies
+# ==============================================================================
+# Python version: 3.12 to 3.14 (numpy 2.5 needs 3.12+)
+# (these are the exact versions used to run the notebooks and save the .pkl files)
+#
+# Install instructions:
+#   python -m venv myenv
+#   myenv\Scripts\activate
+#   pip install -r app/requirements.txt
+#
+# Run the app:
+#   cd app
+#   streamlit run app.py
+#
+# To run the notebooks and the tests also install:
+#   pip install matplotlib==3.11.2 seaborn==0.13.2 scipy==1.18.1 jupyter pytest==9.2.0
+# ==============================================================================
+
+# --- Web App ---
+streamlit==1.68.0
+
+# --- Data Handling ---
+pandas==3.1.2
+numpy==2.5.5
+
+# --- Machine Learning ---
+# same version that was used to save model.pkl
+scikit-learn==1.10.0
