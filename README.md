@@ -17,7 +17,7 @@ A complete data science project that **ranks vehicle insurance claims by fraud r
 8. an **Isolation Forest** test
 9. pytest tests and a **Streamlit workbench**
 
-🌐 **Live App:** [your-app-name.streamlit.app](https://your-app-name.streamlit.app/) *(placeholder: add the link after deploying, see "Deploy" below)*
+🌐 **Live App:** [fraud-anomaly-detection-workbench.streamlit.app](https://fraud-anomaly-detection-workbenchgit-jp4oneo7fupo2zac6eraex.streamlit.app/)
 
 ---
 
